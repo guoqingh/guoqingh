@@ -1,0 +1,12 @@
+{
+  "schedules": [
+    {"name": "第一次浇水", "time": "06:16", "channels": ["wechat"]},
+    {"name": "第二次浇水", "time": "11:36", "channels": ["wechat"]},
+    {"name": "第三次浇水", "time": "16:56", "channels": ["wechat"]},
+    {"name": "第四次浇水", "time": "18:00", "channels": ["wechat"]}
+  ],
+  "channels": {
+    "wechat": {"sendkey": "YOUR_SENDKEY"},
+    "dingtalk": {"webhook": "https://oapi.dingtalk.com/robot/send?access_token=..."}
+  }
+}

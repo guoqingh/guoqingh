@@ -1,0 +1,15 @@
+{
+  "mode": "mode1",
+  "schedules": [
+    {"name": "第一次浇水", "time": "06:16", "channels": ["wxpusher"]},
+    {"name": "第二次浇水", "time": "11:36", "channels": ["wxpusher"]},
+    {"name": "第三次浇水", "time": "16:56", "channels": ["wxpusher"]},
+    {"name": "第四次浇水", "time": "18:00", "channels": ["wxpusher"]}
+  ],
+  "channels": {
+    "wxpusher": {
+      "uid": "UID_KeD6vd37l9LAylyHmp4LKOSVO3oT",
+      "app_token": "REPLACE_WITH_YOUR_WXPUSHER_APP_TOKEN"
+    }
+  }
+}
